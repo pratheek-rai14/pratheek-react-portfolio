@@ -1,0 +1,18 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  min-height: 100vh;
+  background-color: #161513;   /* Dark background */
+  color: #ffffff;              /* White text */
+  font-family: 'Outfit', sans-serif;
+  line-height: 1.6;
+}
+html, body, #root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
